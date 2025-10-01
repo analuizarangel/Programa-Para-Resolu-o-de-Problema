@@ -1,0 +1,15 @@
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\bin\Debug\net7.0\Resolução de problemas.exe
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\bin\Debug\net7.0\Resolução de problemas.deps.json
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\bin\Debug\net7.0\Resolução de problemas.runtimeconfig.json
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\bin\Debug\net7.0\Resolução de problemas.dll
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\bin\Debug\net7.0\Resolução de problemas.pdb
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.csproj.AssemblyReference.cache
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.GeneratedMSBuildEditorConfig.editorconfig
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.AssemblyInfoInputs.cache
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.AssemblyInfo.cs
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.csproj.CoreCompileInputs.cache
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.dll
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\refint\Resolução de problemas.dll
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.pdb
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\Resolução de problemas.genruntimeconfig.cache
+D:\Resolução de Problema\Resolução de problemas\Resolução de problemas\obj\Debug\net7.0\ref\Resolução de problemas.dll
